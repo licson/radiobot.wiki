@@ -1,0 +1,1 @@
+![Radiobot Architecture](https://docs.google.com/drawings/d/1WpiRGAt5PXonmMGvdMydJ6t0ZhdEc40AhtP7razXHhE/pub?w=1476&h=708)
