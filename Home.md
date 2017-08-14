@@ -1,1 +1,1 @@
-Welcome to the radiobot wiki!
+[Configuration](/licson0729/radiobot/wiki/Configuration)
